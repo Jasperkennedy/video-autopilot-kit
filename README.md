@@ -71,3 +71,10 @@ We track performance across releases. Latest results (v1.2.0, macOS M2 Pro, 32GB
 | Bulk insert (100) | 42ms | 98ms | 165ms | Single transaction |
 
 Benchmark source: `benchmarks/` directory. Run with `./gradlew jmh`.
+
+
+## ✨ Contributors
+Thanks to all people who contributed to this project!
+[![Contributors](https://contrib.rocks/image?repo=Jasperkennedy/video-autopilot-kit)](https://github.com/Jasperkennedy/video-autopilot-kit/graphs/contributors)
+## 📄 License
+MIT
