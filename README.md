@@ -78,3 +78,19 @@ Thanks to all people who contributed to this project!
 [![Contributors](https://contrib.rocks/image?repo=Jasperkennedy/video-autopilot-kit)](https://github.com/Jasperkennedy/video-autopilot-kit/graphs/contributors)
 ## 📄 License
 MIT
+
+
+---
+
+## Table of Contents
+
+- [Installation](#installation)
+- [Quick Start](#quick-start)
+- [Configuration](#configuration)
+- [Usage](#usage)
+- [API](#api)
+- [Development](#development)
+- [Contributing](#contributing)
+- [License](#license)
+
+---
